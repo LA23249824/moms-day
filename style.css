@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0px;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0px;
+}
+
+.wrapper {
+    background: url(images/img2.svg) center/contain, url(images/img2.svg) center/contain #fa7a7a;
+    height: 100%;
+    font-family: "Lobster", sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    .congratulation {
+        max-width: 500px;
+        padding: 20px;
+        text-align: center;
+    }
+}
+
+.title,
+.text {
+    color: #ff2e62;
+}
+
+.title {
+    animation: textAppear 1.5s both;
+    animation-delay: 0.5s;
+}
+
+.text {
+    animation: textAppear 1.5s both;
+    animation-delay: 0.5s;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgb(255, 84, 84);
+    }
+
+    50% {
+        box-shadow: 0 0 0 10px rgba(221, 102, 102, 0);
+    }
+}
+
+@keyframes textAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.link {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #ff2e62;
+    width: 200px;
+    display: inline-block;
+    text-align: center;
+    padding: 10px 5px;
+    border-radius: 20px;
+    transition: all 0.5s;
+    animation: pulse 1.5s both infinite;
+    animation-delay: 0.5;
+}
+
+.link:hover {
+    background-color: #ff0040;
+    transform: scale(1.08);
+}
